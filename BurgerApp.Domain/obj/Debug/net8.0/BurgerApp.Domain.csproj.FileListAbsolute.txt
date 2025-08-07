@@ -1,0 +1,11 @@
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Domain\bin\Debug\net8.0\BurgerApp.Domain.deps.json
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Domain\bin\Debug\net8.0\BurgerApp.Domain.dll
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Domain\bin\Debug\net8.0\BurgerApp.Domain.pdb
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Domain\obj\Debug\net8.0\BurgerApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Domain\obj\Debug\net8.0\BurgerApp.Domain.AssemblyInfoInputs.cache
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Domain\obj\Debug\net8.0\BurgerApp.Domain.AssemblyInfo.cs
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Domain\obj\Debug\net8.0\BurgerApp.Domain.csproj.CoreCompileInputs.cache
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Domain\obj\Debug\net8.0\BurgerApp.Domain.dll
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Domain\obj\Debug\net8.0\refint\BurgerApp.Domain.dll
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Domain\obj\Debug\net8.0\BurgerApp.Domain.pdb
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Domain\obj\Debug\net8.0\ref\BurgerApp.Domain.dll

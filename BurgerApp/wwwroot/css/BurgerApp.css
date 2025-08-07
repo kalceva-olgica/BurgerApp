@@ -1,0 +1,17 @@
+﻿body {
+    background-image: url("https://images4.alphacoders.com/913/913175.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    margin: 0;
+}
+
+
+btn {
+    cursor: pointer;
+}
+
+/*.burgerIndexBody {
+    color: white;
+}*/

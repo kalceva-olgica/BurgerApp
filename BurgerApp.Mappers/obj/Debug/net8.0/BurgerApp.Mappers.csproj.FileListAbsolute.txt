@@ -1,0 +1,17 @@
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Mappers\bin\Debug\net8.0\BurgerApp.Mappers.deps.json
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Mappers\bin\Debug\net8.0\BurgerApp.Mappers.dll
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Mappers\bin\Debug\net8.0\BurgerApp.Mappers.pdb
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Mappers\bin\Debug\net8.0\BurgerApp.Domain.dll
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Mappers\bin\Debug\net8.0\BurgerApp.Dtos.dll
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Mappers\bin\Debug\net8.0\BurgerApp.Dtos.pdb
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Mappers\bin\Debug\net8.0\BurgerApp.Domain.pdb
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Mappers\obj\Debug\net8.0\BurgerApp.Mappers.csproj.AssemblyReference.cache
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Mappers\obj\Debug\net8.0\BurgerApp.Mappers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Mappers\obj\Debug\net8.0\BurgerApp.Mappers.AssemblyInfoInputs.cache
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Mappers\obj\Debug\net8.0\BurgerApp.Mappers.AssemblyInfo.cs
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Mappers\obj\Debug\net8.0\BurgerApp.Mappers.csproj.CoreCompileInputs.cache
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Mappers\obj\Debug\net8.0\BurgerAp.27E61E65.Up2Date
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Mappers\obj\Debug\net8.0\BurgerApp.Mappers.dll
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Mappers\obj\Debug\net8.0\refint\BurgerApp.Mappers.dll
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Mappers\obj\Debug\net8.0\BurgerApp.Mappers.pdb
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Mappers\obj\Debug\net8.0\ref\BurgerApp.Mappers.dll

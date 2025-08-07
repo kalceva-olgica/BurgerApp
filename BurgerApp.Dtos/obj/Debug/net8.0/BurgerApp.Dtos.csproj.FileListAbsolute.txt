@@ -1,0 +1,15 @@
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Dtos\bin\Debug\net8.0\BurgerApp.Dtos.deps.json
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Dtos\bin\Debug\net8.0\BurgerApp.Dtos.dll
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Dtos\bin\Debug\net8.0\BurgerApp.Dtos.pdb
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Dtos\obj\Debug\net8.0\BurgerApp.Dtos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Dtos\obj\Debug\net8.0\BurgerApp.Dtos.AssemblyInfoInputs.cache
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Dtos\obj\Debug\net8.0\BurgerApp.Dtos.AssemblyInfo.cs
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Dtos\obj\Debug\net8.0\BurgerApp.Dtos.csproj.CoreCompileInputs.cache
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Dtos\obj\Debug\net8.0\BurgerApp.Dtos.dll
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Dtos\obj\Debug\net8.0\refint\BurgerApp.Dtos.dll
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Dtos\obj\Debug\net8.0\BurgerApp.Dtos.pdb
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Dtos\obj\Debug\net8.0\ref\BurgerApp.Dtos.dll
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Dtos\bin\Debug\net8.0\BurgerApp.Domain.dll
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Dtos\bin\Debug\net8.0\BurgerApp.Domain.pdb
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Dtos\obj\Debug\net8.0\BurgerApp.Dtos.csproj.AssemblyReference.cache
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Dtos\obj\Debug\net8.0\BurgerAp.373D3C9D.Up2Date

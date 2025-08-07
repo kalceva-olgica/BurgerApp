@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35818.85
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BurgerApp", "BurgerApp.csproj", "{8206EC4D-7183-4D0D-84FC-5D45B1E3320C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BurgerApp.DataAccess", "..\BurgerApp.DataAccess\BurgerApp.DataAccess.csproj", "{8FCDAA8C-C1E2-4318-AF03-3CBB70819002}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BurgerApp.Domain", "..\BurgerApp.Domain\BurgerApp.Domain.csproj", "{EC0EE405-D55C-424B-9EE0-58BEA93F19DD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BurgerApp.Services", "..\BurgerApp.Services\BurgerApp.Services.csproj", "{E2EC3BBA-39C0-4A5F-A81B-CC9EE357B337}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BurgerApp.Dtos", "..\BurgerApp.Dtos\BurgerApp.Dtos.csproj", "{EA8B40E4-5623-461A-B94D-7E19BC8DC2A3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BurgerApp.Mappers", "..\BurgerApp.Mappers\BurgerApp.Mappers.csproj", "{96E51FF6-C6F9-4A81-A298-8607DB623033}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8206EC4D-7183-4D0D-84FC-5D45B1E3320C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8206EC4D-7183-4D0D-84FC-5D45B1E3320C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8206EC4D-7183-4D0D-84FC-5D45B1E3320C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8206EC4D-7183-4D0D-84FC-5D45B1E3320C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8FCDAA8C-C1E2-4318-AF03-3CBB70819002}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8FCDAA8C-C1E2-4318-AF03-3CBB70819002}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8FCDAA8C-C1E2-4318-AF03-3CBB70819002}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8FCDAA8C-C1E2-4318-AF03-3CBB70819002}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EC0EE405-D55C-424B-9EE0-58BEA93F19DD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EC0EE405-D55C-424B-9EE0-58BEA93F19DD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EC0EE405-D55C-424B-9EE0-58BEA93F19DD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EC0EE405-D55C-424B-9EE0-58BEA93F19DD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E2EC3BBA-39C0-4A5F-A81B-CC9EE357B337}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E2EC3BBA-39C0-4A5F-A81B-CC9EE357B337}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E2EC3BBA-39C0-4A5F-A81B-CC9EE357B337}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E2EC3BBA-39C0-4A5F-A81B-CC9EE357B337}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EA8B40E4-5623-461A-B94D-7E19BC8DC2A3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA8B40E4-5623-461A-B94D-7E19BC8DC2A3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA8B40E4-5623-461A-B94D-7E19BC8DC2A3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA8B40E4-5623-461A-B94D-7E19BC8DC2A3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{96E51FF6-C6F9-4A81-A298-8607DB623033}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{96E51FF6-C6F9-4A81-A298-8607DB623033}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{96E51FF6-C6F9-4A81-A298-8607DB623033}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{96E51FF6-C6F9-4A81-A298-8607DB623033}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DCDBEEEA-CE97-4D69-9393-82F3769A47FA}
+	EndGlobalSection
+EndGlobal

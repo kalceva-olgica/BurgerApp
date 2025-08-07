@@ -1,0 +1,23 @@
+﻿﻿
+@model HomeVM
+
+<style>
+    .card {
+        max-width: 300px;
+        margin-right: 8px;
+    }
+</style>
+
+<body>
+<div class="container form">
+     <h1 class="text-bold" color="black">Statistics</h1>
+     <div class="card mt-3">
+            <div class=" card card-header">
+                Most Popular Burger
+            </div>
+            <div class="card card-body">
+                <h5 class="card-title">@Model.MostPopularBurger.Name</h5>
+            </div>
+        </div>
+</div>
+</body>

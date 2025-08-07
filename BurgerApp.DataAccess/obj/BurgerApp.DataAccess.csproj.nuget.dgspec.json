@@ -1,0 +1,302 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\kalce\\OneDrive\\Desktop\\Burgers\\BurgerApp.DataAccess\\BurgerApp.DataAccess.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\kalce\\OneDrive\\Desktop\\Burgers\\BurgerApp.DataAccess\\BurgerApp.DataAccess.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\kalce\\OneDrive\\Desktop\\Burgers\\BurgerApp.DataAccess\\BurgerApp.DataAccess.csproj",
+        "projectName": "BurgerApp.DataAccess",
+        "projectPath": "C:\\Users\\kalce\\OneDrive\\Desktop\\Burgers\\BurgerApp.DataAccess\\BurgerApp.DataAccess.csproj",
+        "packagesPath": "C:\\Users\\kalce\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\kalce\\OneDrive\\Desktop\\Burgers\\BurgerApp.DataAccess\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\kalce\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\kalce\\OneDrive\\Desktop\\Burgers\\BurgerApp.Domain\\BurgerApp.Domain.csproj": {
+                "projectPath": "C:\\Users\\kalce\\OneDrive\\Desktop\\Burgers\\BurgerApp.Domain\\BurgerApp.Domain.csproj"
+              },
+              "C:\\Users\\kalce\\OneDrive\\Desktop\\Burgers\\BurgerApp.Dtos\\BurgerApp.Dtos.csproj": {
+                "projectPath": "C:\\Users\\kalce\\OneDrive\\Desktop\\Burgers\\BurgerApp.Dtos\\BurgerApp.Dtos.csproj"
+              },
+              "C:\\Users\\kalce\\OneDrive\\Desktop\\Burgers\\BurgerApp.Mappers\\BurgerApp.Mappers.csproj": {
+                "projectPath": "C:\\Users\\kalce\\OneDrive\\Desktop\\Burgers\\BurgerApp.Mappers\\BurgerApp.Mappers.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.200/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\kalce\\OneDrive\\Desktop\\Burgers\\BurgerApp.Domain\\BurgerApp.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\kalce\\OneDrive\\Desktop\\Burgers\\BurgerApp.Domain\\BurgerApp.Domain.csproj",
+        "projectName": "BurgerApp.Domain",
+        "projectPath": "C:\\Users\\kalce\\OneDrive\\Desktop\\Burgers\\BurgerApp.Domain\\BurgerApp.Domain.csproj",
+        "packagesPath": "C:\\Users\\kalce\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\kalce\\OneDrive\\Desktop\\Burgers\\BurgerApp.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\kalce\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.200/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\kalce\\OneDrive\\Desktop\\Burgers\\BurgerApp.Dtos\\BurgerApp.Dtos.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\kalce\\OneDrive\\Desktop\\Burgers\\BurgerApp.Dtos\\BurgerApp.Dtos.csproj",
+        "projectName": "BurgerApp.Dtos",
+        "projectPath": "C:\\Users\\kalce\\OneDrive\\Desktop\\Burgers\\BurgerApp.Dtos\\BurgerApp.Dtos.csproj",
+        "packagesPath": "C:\\Users\\kalce\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\kalce\\OneDrive\\Desktop\\Burgers\\BurgerApp.Dtos\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\kalce\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\kalce\\OneDrive\\Desktop\\Burgers\\BurgerApp.Domain\\BurgerApp.Domain.csproj": {
+                "projectPath": "C:\\Users\\kalce\\OneDrive\\Desktop\\Burgers\\BurgerApp.Domain\\BurgerApp.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.200/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\kalce\\OneDrive\\Desktop\\Burgers\\BurgerApp.Mappers\\BurgerApp.Mappers.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\kalce\\OneDrive\\Desktop\\Burgers\\BurgerApp.Mappers\\BurgerApp.Mappers.csproj",
+        "projectName": "BurgerApp.Mappers",
+        "projectPath": "C:\\Users\\kalce\\OneDrive\\Desktop\\Burgers\\BurgerApp.Mappers\\BurgerApp.Mappers.csproj",
+        "packagesPath": "C:\\Users\\kalce\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\kalce\\OneDrive\\Desktop\\Burgers\\BurgerApp.Mappers\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\kalce\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\kalce\\OneDrive\\Desktop\\Burgers\\BurgerApp.Dtos\\BurgerApp.Dtos.csproj": {
+                "projectPath": "C:\\Users\\kalce\\OneDrive\\Desktop\\Burgers\\BurgerApp.Dtos\\BurgerApp.Dtos.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.200/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
