@@ -19,3 +19,4 @@ C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Services\bin\Debug\net8.0\Burg
 C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Services\bin\Debug\net8.0\BurgerApp.Dtos.pdb
 C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Services\bin\Debug\net8.0\BurgerApp.Mappers.pdb
 C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Services\obj\Debug\net8.0\BurgerAp.9ACE075E.Up2Date
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Services\obj\Debug\net8.0\BurgerApp.Services.sourcelink.json

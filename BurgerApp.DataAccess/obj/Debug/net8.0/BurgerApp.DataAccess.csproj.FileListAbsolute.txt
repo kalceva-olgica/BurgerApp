@@ -19,3 +19,4 @@ C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.DataAccess\bin\Debug\net8.0\Bu
 C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.DataAccess\bin\Debug\net8.0\BurgerApp.Mappers.dll
 C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.DataAccess\bin\Debug\net8.0\BurgerApp.Dtos.pdb
 C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.DataAccess\bin\Debug\net8.0\BurgerApp.Mappers.pdb
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.DataAccess\obj\Debug\net8.0\BurgerApp.DataAccess.sourcelink.json

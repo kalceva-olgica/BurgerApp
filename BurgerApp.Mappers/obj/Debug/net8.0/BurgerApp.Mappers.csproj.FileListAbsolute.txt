@@ -15,3 +15,4 @@ C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Mappers\obj\Debug\net8.0\Burge
 C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Mappers\obj\Debug\net8.0\refint\BurgerApp.Mappers.dll
 C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Mappers\obj\Debug\net8.0\BurgerApp.Mappers.pdb
 C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Mappers\obj\Debug\net8.0\ref\BurgerApp.Mappers.dll
+C:\Users\kalce\OneDrive\Desktop\Burgers\BurgerApp.Mappers\obj\Debug\net8.0\BurgerApp.Mappers.sourcelink.json

@@ -17,6 +17,23 @@
             </div>
             <div class="card card-body">
                 <h5 class="card-title">@Model.MostPopularBurger.Name</h5>
+                <p class="card-text">Price: @Model.MostPopularBurger.Price $</p>
+            </div>
+        </div>
+        <div class="card mt-3">
+            <div class=" card card-header">
+                Number of Orders
+            </div>
+            <div class="card card-body">
+                <h5 class="card-title">@Model.NumberOfOrders</h5>
+            </div>
+        </div>
+        <div class="card mt-3">
+            <div class=" card card-header">
+                Average Order Price
+            </div>
+            <div class="card card-body">
+                <h5 class="card-title">@Model.AveragePriceOfOrder.ToString("0.0")</h5>
             </div>
         </div>
 </div>

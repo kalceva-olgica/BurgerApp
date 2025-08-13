@@ -18,8 +18,14 @@ public class HomeController : Controller
         var homeVM = new HomeVM
         {
             MostPopularBurger = _orderService.MostPopularBurger(),
-            //NumberOrOrders = _orderService.NumberOfOrders(),
+            NumberOfOrders = _orderService.NumberOfOrders(),
+            AveragePriceOfOrder = _orderService.AverageOrderPrice()
         };
         return View(homeVM);
+    }
+
+    public IActionResult AboutUs()
+    {
+        return View();
     }
 }
